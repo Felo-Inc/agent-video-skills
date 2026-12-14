@@ -5,8 +5,8 @@
     "url": "https://github.com"
   },
   "metadata": {
-    "description": "A curated collection of Agent Skills for AI video creation — prompting, generation, editing, subtitles, sound design, shorts and programmatic motion graphics",
-    "version": "1.1.0"
+    "description": "A curated collection of Agent Skills for AI video creation — prompting, teardown, generation, 2.5D stills, editing, colour, cut craft, store previews, subtitles, sound design, shorts, programmatic motion graphics, quality gates, publishing metadata and delivery budgets",
+    "version": "1.4.0"
   },
   "plugins": [
     {
@@ -15,6 +15,20 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/video-prompt-studio"]
+    },
+    {
+      "name": "cinematic-shot-list",
+      "description": "Direct a piece as director and previs supervisor: beats, shot list, coverage, keyframes and coded repair",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/cinematic-shot-list"]
+    },
+    {
+      "name": "viral-video-breakdown",
+      "description": "Tear a video down to a shot table, mechanism, reusable template, batch variants and a production brief",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/viral-video-breakdown"]
     },
     {
       "name": "openrouter-video-gen",
@@ -36,6 +50,20 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/text-to-video"]
+    },
+    {
+      "name": "audiogram",
+      "description": "Turn podcast or voice audio into a captioned waveform video for Reels, TikTok and Shorts",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/audiogram"]
+    },
+    {
+      "name": "product-photo-to-video",
+      "description": "Turn one flat product photo into a 3-6 plane 2.5D parallax loop with a seamless seam",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/product-photo-to-video"]
     },
     {
       "name": "motion-graphics-video",
@@ -64,6 +92,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/ai-video-production"]
+    },
+    {
+      "name": "product-launch-video",
+      "description": "Produce a 15-30s product launch video in Remotion with a four-critic review loop and a per-platform pack",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/product-launch-video"]
     },
     {
       "name": "ffmpeg-video-edit",
@@ -169,6 +204,111 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/product-video-hooks"]
+    },
+    {
+      "name": "demo-recording",
+      "description": "Record a scripted browser flow into a clean demo video with a visible cursor, then verify by eye",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/demo-recording"]
+    },
+    {
+      "name": "video-qc-gate",
+      "description": "Measure a rendered master before publishing: size, hook, freezes, dead air, black frames, logo, safe zones",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/video-qc-gate"]
+    },
+    {
+      "name": "retention-oracle",
+      "description": "Score short-form retention risk before posting: hook timing, dead stretches, text load, loudness, beat alignment",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/retention-oracle"]
+    },
+    {
+      "name": "video-seo",
+      "description": "Write YouTube titles, chapters and descriptions that rank, plus a VideoObject embed for the blog post",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/video-seo"]
+    },
+    {
+      "name": "ad-compliance-check",
+      "description": "Audit a finished AI ad for claim, disclosure, synthetic-performer and platform-policy failures",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/ad-compliance-check"]
+    },
+    {
+      "name": "app-store-assets",
+      "description": "Validate App Store screenshots, preview videos, icon and metadata against Apple's exact specs and review rules",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/app-store-assets"]
+    },
+    {
+      "name": "grade-critic",
+      "description": "Review a grade like a colorist's scopes: clipping, colour cast, skin tone, saturation and set consistency",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/grade-critic"]
+    },
+    {
+      "name": "film-lab",
+      "description": "Emulate negative stock, print stock and gauge texture, and export the colour-only look as a .cube LUT",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/film-lab"]
+    },
+    {
+      "name": "beat-snap-reeditor",
+      "description": "Snap every cut of a finished edit onto the music grid with tiny speed changes, trims or holds",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/beat-snap-reeditor"]
+    },
+    {
+      "name": "cut-point-finder",
+      "description": "Find frame-exact cut points from blinks, line ends, motion peaks and inevitable exits, with the evidence",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/cut-point-finder"]
+    },
+    {
+      "name": "match-cut-finder",
+      "description": "Find frames across clips that share shape, colour, position or motion, and render the match cut",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/match-cut-finder"]
+    },
+    {
+      "name": "split-edit-builder",
+      "description": "Turn hard dialogue cuts into J-cuts and L-cuts with room tone fill and a CMX3600 EDL",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/split-edit-builder"]
+    },
+    {
+      "name": "talking-head-edit",
+      "description": "Cut ums and retakes from a word-level transcript, then build overlays synced to the spoken word",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/talking-head-edit"]
+    },
+    {
+      "name": "app-preview-video",
+      "description": "Make a store preview inside Apple's 886x1920, 15-30s, 30fps envelope with a matching loop seam",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/app-preview-video"]
+    },
+    {
+      "name": "delivery-fit",
+      "description": "Solve bitrate for a target file size, pick the resolution that fits, then measure VMAF",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/delivery-fit"]
     }
   ]
 }
