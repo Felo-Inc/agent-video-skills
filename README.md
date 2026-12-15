@@ -61,7 +61,7 @@ cp -r skills/<skill-name> .agents/skills/
 
 ## Skills
 
-43 skills across seven stages of the video workflow. Each link opens the full SKILL.md.
+46 skills across seven stages of the video workflow. Each link opens the full SKILL.md.
 
 ### Plan & prompt
 
@@ -98,6 +98,7 @@ cp -r skills/<skill-name> .agents/skills/
 | [`motion-graphics-video`](skills/motion-graphics-video) | Directs then renders a motion-graphics MP4 from HTML/CSS/SVG with Chromium and ffmpeg, with optional synthesized effects | you want a directed explainer, launch film or kinetic-typography piece with no live action |
 | [`remotion-video`](skills/remotion-video) | Builds a product or brand video in React + Remotion, from an approved brief and storyboard to a rendered MP4 | you want a repeatable, code-built promo or product demo |
 | [`remotion-best-practices`](skills/remotion-best-practices) | Routes to the precise Remotion rule for animation, timing, captions, audio, charts, 3D and more | you are writing or debugging Remotion code and need the correct API pattern |
+| [`kinetic-typography`](skills/kinetic-typography) | Animates type that still reads — mask-up, blur-in, clip wipes, per-character stagger, variable-font weight, text on a path — across CSS, GSAP, Framer Motion and Remotion, delivered as one HTML file with a freeze harness | a headline, title card or lyric line has to move, and cheap timing would ruin it |
 
 ### End-to-end production
 
@@ -105,6 +106,7 @@ cp -r skills/<skill-name> .agents/skills/
 | --- | --- | --- |
 | [`ai-video-production`](skills/ai-video-production) | Full narrated-explainer and music-video pipeline: script, storyboard with decision log, TTS + ASR check, VO-driven timing, Remotion graphics, publish | a solo creator is producing a finished explainer, tutorial or music video |
 | [`product-launch-video`](skills/product-launch-video) | Produces a 15–30s launch video in Remotion — real UI copy only, product on screen within 3s, four independent review passes, per-platform deliverable pack | a feature or product is shipping and needs a social-ready clip for X, LinkedIn, Shorts or a landing page |
+| [`article-to-video`](skills/article-to-video) | Turns a web article into a 1920×1080 Remotion explainer: harvests figures, captions and design tokens, mines the buried point, commits a reviewable `storyboard.json`, subsets CJK fonts locally — plus a 口播 mode that re-times the cut to speech | an article, blog post or changelog should become an explainer video or a recordable narration script |
 
 ### Edit, captions & delivery
 
@@ -127,6 +129,7 @@ cp -r skills/<skill-name> .agents/skills/
 | [`grade-critic`](skills/grade-critic) | Reads the grade like scopes: black and white points, clipping, neutral cast in Lab, skin hue against the vectorscope line, and set consistency across shots | footage looks off or a batch from several cameras does not match, and "warmer" is not an answer |
 | [`film-lab`](skills/film-lab) | Emulates a negative, a print and a gauge with tone curves, crosstalk, halation, bloom and density grain, then exports the colour-only stage as a `.cube` LUT | you want a film look built from the physics rather than a filter preset |
 | [`talking-head-edit`](skills/talking-head-edit) | Cuts ums, false starts and retakes from a word-level transcript, rebuilds the transcript against the new timeline, then places every full-screen visual and sound effect on the exact spoken word | you recorded yourself and need the ums gone plus visuals that land on the right syllable |
+| [`video-recap`](skills/video-recap) | Cuts a recap from long footage on one `timeline.json`: confirmed aspect gate, contact-sheet review, voice-over measured and never sped up, −14 LUFS render and deterministic physical checks with review hints | you need a 30–240s narrated recap or 解说 built from longer source footage |
 
 ### Record, verify & publish
 
@@ -190,6 +193,9 @@ All upstream projects are MIT-licensed. Full license texts and copyright notices
 | talking-head-edit | [hassancs91/claude-youtube-editor](https://github.com/hassancs91/claude-youtube-editor) | Hassan | MIT |
 | app-preview-video | [trunghaiy/appshot](https://github.com/trunghaiy/appshot) | trunghaiy | MIT |
 | delivery-fit | [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) | YKLovePython | MIT |
+| kinetic-typography | [iart-ai/kinetic-typography-skills — kinetic-typography](https://github.com/iart-ai/kinetic-typography-skills/tree/HEAD/skills/kinetic-typography) | iart.ai | MIT |
+| video-recap | [zenstory-ai/video-recap-skills — video-recap](https://github.com/zenstory-ai/video-recap-skills/tree/HEAD/skills/video-recap) | PiteChen | MIT |
+| article-to-video | [cclank/lanshu-html2video-skill](https://github.com/cclank/lanshu-html2video-skill) | cclank | MIT |
 
 See each skill's `SKILL.md` → **Inspiration & credit** section for details.
 

@@ -62,10 +62,11 @@ and dark themes.
 
 ## Why this skill collection exists
 
-The 43 skills in this repository are the same building blocks Meltica is built around — finding
+The 46 skills in this repository are the same building blocks Meltica is built around — finding
 creative references, breaking a working video down to its method, writing hooks and structured video
 prompts, planning shots, generating clips, animating a single product still, lip sync, localization,
-editing, sound design, subtitles, thumbnails and repurposing long videos into shorts, then cutting to
+editing, sound design, subtitles, thumbnails, animating headlines, turning articles into explainers
+and cutting narrated recaps, then cutting to
 the frame and to the beat, grading against scopes, checking the master before it ships, fitting it into
 a size limit, writing the metadata that makes it rank and keeping the ad inside platform policy.
 We publish them as open, MIT-licensed Agent Skills because good video tooling should be usable

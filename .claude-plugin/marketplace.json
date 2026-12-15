@@ -5,8 +5,8 @@
     "url": "https://github.com"
   },
   "metadata": {
-    "description": "A curated collection of Agent Skills for AI video creation — prompting, teardown, generation, 2.5D stills, editing, colour, cut craft, store previews, subtitles, sound design, shorts, programmatic motion graphics, quality gates, publishing metadata and delivery budgets",
-    "version": "1.4.0"
+    "description": "A curated collection of Agent Skills for AI video creation — prompting, teardown, generation, 2.5D stills, editing, colour, cut craft, kinetic typography, article explainers, narrated recaps, store previews, subtitles, sound design, shorts, programmatic motion graphics, quality gates, publishing metadata and delivery budgets",
+    "version": "1.5.0"
   },
   "plugins": [
     {
@@ -309,6 +309,27 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/delivery-fit"]
+    },
+    {
+      "name": "kinetic-typography",
+      "description": "Animate headlines that still read: mask-up, blur-in, clip wipes, per-character stagger, variable-font weight and text on a path, with a freeze harness",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/kinetic-typography"]
+    },
+    {
+      "name": "video-recap",
+      "description": "Cut a 30-240s narrated recap from long footage on one timeline.json, with measured voice-over and deterministic physical checks",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/video-recap"]
+    },
+    {
+      "name": "article-to-video",
+      "description": "Turn a web article into a 1920x1080 Remotion explainer: harvest figures and tokens, mine the point, storyboard.json, local CJK subsets, optional spoken narration mode",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/article-to-video"]
     }
   ]
 }
